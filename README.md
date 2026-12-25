@@ -1,2 +1,2 @@
 # cifar10_train
-link source : datasets.CIFAR10
+dataset source : datasets.CIFAR10
